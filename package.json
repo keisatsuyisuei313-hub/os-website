@@ -1,0 +1,21 @@
+{
+  "name": "small-shop-starter",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @small-shop/web",
+    "build": "npm run build --workspace @small-shop/web",
+    "mobile": "npm run start --workspace @small-shop/mobile",
+    "typecheck": "npm run typecheck --workspace @small-shop/web && npm run typecheck --workspace @small-shop/mobile"
+  },
+  "overrides": {
+    "@expo/fingerprint": {
+      "minimatch": "^11.0.1"
+    },
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  }
+}
